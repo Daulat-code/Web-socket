@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: websockrt
+server:
+  port: 3000
